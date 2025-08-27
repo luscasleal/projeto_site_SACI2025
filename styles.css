@@ -1,0 +1,103 @@
+ body {
+  margin: 0;   /* espaço em volta da página */
+  padding: 0;     /* espaço interno do body */
+}
+
+ .nav-bar{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-image: url('img/fundo.png');
+    background-size: cover;      /* cobre toda a barra */
+    background-repeat: no-repeat;/* evita repetição */
+    background-position: center; /* centraliza a imagem */
+ }
+
+
+.nav-itens {
+    display: flex;
+    overflow-x: auto;
+    white-space: nowrap;
+    flex-direction: row;
+    /* gap: 15px; */
+    /* padding: 1px 10px; */
+    padding-left: 3%;
+    font-family: 'Press Start 2P';
+    font-size: 0.75em;
+    scrollbar-width: none;
+    color: #fff;
+    width: 100%;              /* <--- IMPORTANTE */
+    box-sizing: border-box;   /* inclui o padding na largura */
+}
+
+   .nav-itens::-webkit-scrollbar {
+      display: none; /* Chrome/Safari: remove barra de rolagem */
+    }
+
+    .iten-nav-itens{
+      padding: 1.5%;
+    }
+
+ .navimg{
+    padding: 5px;
+ }
+ 
+ .saci-container {
+    display: flex;
+    flex-direction:row; 
+    align-items: center;  
+    justify-content: center;
+    gap: 8px;
+    text-align: center; 
+    margin: 15px;
+    padding: 10px;
+  }
+
+  .saci-container h1,
+  .saci-container h2 {
+    font-family: 'Press Start 2P';
+    color: #332B61;
+    margin: 0;
+  }
+
+  .saci-container h1 {
+    font-size: 32px;
+  }
+
+  .saci-container h2 {
+    font-size: 16px;
+  }
+
+  .saci-brackets {
+    font-size: 30px;
+  }
+
+  .p-container {
+    align-items: center;  
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .p-container::first-letter{
+    font-weight: bold;
+    font-size: 2em;    
+  }
+
+  @media (min-width: 0px) {
+  .p-container {
+    padding: 5% 10%;
+    margin: 10px;
+    text-align: center;
+    font-family: "Prompt";
+  }
+}
+
+  @media (min-width: 1000px) {
+  .p-container {
+    padding: 10% 20%;
+    margin: 10px;
+    text-align: center;
+    font-family: "Prompt";
+  }
+}
